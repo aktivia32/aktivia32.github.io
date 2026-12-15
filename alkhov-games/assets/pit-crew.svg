@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 529 94" role="img" aria-labelledby="name">
+  <title id="name">PIT CREW</title>
+  <g transform="translate(21 3) skewX(-13)" fill-rule="evenodd">
+    <g fill="#fff">
+      <path d="M0 88V0h54l11 11v38L54 60H24v28zm24-48h18V20H24z"/>
+      <path d="M72 88V0h24v88zM102 0h66v21h-21v67h-24V21h-21z"/>
+    </g>
+    <g fill="#ffcf32">
+      <path d="M204 0h43l11 11v23h-24V21h-17v46h17V54h24v23l-11 11h-43l-11-11V11z"/>
+      <path d="M266 88V0h54l11 11v35l-10 10 14 32h-26l-11-29h-8v29zm24-48h18V20h-18z"/>
+      <path d="M341 0h59v20h-35v14h30v19h-30v15h35v20h-59z"/>
+      <path d="M405 0h24l5 56 11-56h22l10 56 6-56h23l-15 88h-26l-10-47-10 47h-26z"/>
+    </g>
+  </g>
+</svg>

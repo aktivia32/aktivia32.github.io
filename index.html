@@ -1,341 +1,118 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="ru">
 <head>
-<title>Автосалон</title>
-<link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
-
-<script src="js/jquery.min.js"></script>
-
-<link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
-
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="keywords" content="Bike-shop Responsive web template, Bootstrap Web Templates, Flat Web Templates, Andriod Compatible web template, 
-Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, SonyErricsson, Motorola web design" />
-<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
-
-<link href='http://fonts.googleapis.com/css?family=Roboto:500,900,100,300,700,400' rel='stylesheet' type='text/css'>
-<!--webfont-->
-<!-- dropdown -->
-<script src="js/jquery.easydropdown.js"></script>
-<link href="css/nav.css" rel="stylesheet" type="text/css" media="all"/>
-<script src="js/scripts.js" type="text/javascript"></script>
-<!--js-->
-<!--Не всегда работает, надо переделать>
-<!---- start-smoth-scrolling---->
-		<script type="text/javascript" src="js/move-top.js"></script>
-		<script type="text/javascript" src="js/easing.js"></script>
-		<script type="text/javascript">
-			jQuery(document).ready(function($) {
-				$(".scroll").click(function(event){		
-					event.preventDefault();
-					$('html,body').animate({scrollTop:$(this.hash).offset().top},900);
-				});
-			});
-		</script>
-<!---- start-smoth-scrolling---->
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0d13">
+  <title>Alkhov Games — PIT CREW: Auto Workshop</title>
+  <meta name="description" content="Официальный сайт Alkhov Games. PIT CREW: Auto Workshop для iPhone и iPad. Трейлер, игровые кадры и поддержка.">
+  <link rel="icon" href="alkhov-games/assets/alkhov.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="alkhov-games/style.css">
+  <link rel="preload" href="alkhov-games/assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <script defer src="alkhov-games/main.js"></script>
 </head>
-<body>
-<!--banner-->
-<script src="js/responsiveslides.min.js"></script>
-<script>  
-    $(function () {
-      $("#slider").responsiveSlides({
-      	auto: true,
-      	nav: true,
-      	speed: 500,
-        namespace: "callbacks",
-        pager: true,
-      });
-    });
-  </script>
-<div class="banner-bg banner-bg1">	
-	  <div class="container">
-			 <div class="header">
-			       <div class="logo">
-						 <a href="index.html"><img src="images/logo.png" width="120" height="40" alt=""/></a>
-				   </div>							 
-				  <div class="top-nav">										 
-						<label class="mobile_menu" for="mobile_menu">
-						<span>Меню</span>
-						</label>
-						<input id="mobile_menu" type="checkbox">
-					   <ul class="nav">
-						  <li class="dropdown1"><a href="404.html">АВТОМОБИЛИ</a>
-							  <ul class="dropdown2">
-									<li><a href="single1.html">NISSAN GT-R 2018</a></li>
-									<li><a href="single2.html">SUBARU BRZ 2016</a></li>
-									<li><a href="single3.html">SUBARU IMPREZA WRX STI 2018</a></li>
-									<li><a href="single4.html">TOYOTA SUPRA 1989</a></li>
-									<li><a href="single5.html">TOYOTA MR2 1986</a></li>	
-									<li><a href="single6.html">MITSUBISHI LANCER EVOLUTION 9 2006</a></li>	
-									<li><a href="single7.html">LEXUS LC500 2018</a></li>	
-									<li><a href="single8.html">HONDA CIVIC TYPE R 2018</a></li>
-									<li><a href="single9.html">TOYOTA SUPRA 1994</a></li>									
-							  </ul>
-						  </li>
-					  <li class="dropdown1"><a href="404.html">ЗАПЧАСТИ</a>
-							 <ul class="dropdown2">
-									<li><a href="404.html">ДВС</a></li>
-									<li><a href="404.html">КУЗОВ</a></li>
-									<li><a href="404.html">ХОДОВАЯ ЧАСТЬ</a></li>
-									<li><a href="404.html">ТРАНСМИССИЯ</a></li>
-							  </ul>
-						 </li>    
-						 <li class="dropdown1"><a href="404.html">АКСЕССУАРЫ</a>
-							 <ul class="dropdown2">
-									<li><a href="404.html">ДИСКИ</a></li>
-										<li><a href="404.html">СИДЕНИЯ</a></li>
-										<li><a href="404.html">ОБВЕС</a></li>
-										<li><a href="404.html">ФАРЫ</a></li>
-							  </ul>
-						 </li>              
-						 <li class="dropdown1"><a href="contact.html">О НАС</a>
-							 <ul class="dropdown2">
-									<li><a href="contact.html">КОНТАКТЫ</a></li>
-							  </ul>
-						 </li>
-						  <a class="shop" href="404.html"><img src="images/cart.png" alt=""/></a>
-					  </ul>
-				 </div>
-				 <div class="clearfix"></div>
-			 </div>
-	  </div>	 
-	 <div class="caption">
-		 <div class="slider">
-					   <div class="callbacks_container">
-						   <ul class="rslides" id="slider">
-							    <li><h1>НОВЫЕ ПОСТУПЛЕНИЯ</h1></li>
-								<li><h1>ВЫБЕРИТЕ АВТО СВОЕЙ МЕЧТЫ</h1></li>	
-								<li><h1>ДОСТАВКА АВТО ПРЯМО К ПОРОГУ</h1></li>	
-						  </ul>
-						  <p>Вы <span>просто</span> выбираете <span>авто</span> и мы доставим его <span>к вам домой.</span></p>
-						  <a class="morebtn" href="404.html">КАТАЛОГ</a>
-					  </div>
-				  </div>
-	 </div>
-	 <div class="dwn">
-		<a class="scroll" href="#cate"><img src="images/scroll.png" alt=""/></a>
-	 </div>				 
-</div>
-<!--/banner-->
-<div id="cate" class="categories">
-	 <div class="container">
-		 <h2>КАТЕГОРИИ</h2>
-		 <div class="categorie-grids">
-			 <a href="404.html"><div class="col-md-4 cate-grid grid1">
-				 <h4>ТУРБО</h4>
-				 <p>Хотите ощутить резкий подхват турбомотора?</p>
-				 <a class="store" href="404.html">В МАГАЗИН</a>
-			 </div></a>
-			 <a href="404.html"><div class="col-md-4 cate-grid grid2">
-				 <h4>КОМПРЕССОР</h4>
-				 <p>Огромный объем ДВС с неповторимым звуком</p>
-				 <a class="store" href="404.html">В МАГАЗИН</a>
-			 </div></a>
-			 <a href="404.html"><div class="col-md-4 cate-grid grid3">
-				 <h4>АТМО</h4>
-				 <p>Классические японские автомобили с задним приводом</p>
-				 <a class="store" href="404.html">В МАГАЗИН</a>
-			 </div></a>
-			 <div class="clearfix"></div>
-		 </div>
-	 </div>
-</div>
-<!--bikes-->
-<div class="bikes">	
-		 <h3>ПОПУЛЯРНЫЕ МОДЕЛИ</h3>
-		 <div class="bikes-grids">			 
-			 <ul id="flexiselDemo1">
-				 <li>
-					 <img src="images/bik1.jpg" alt=""/>
-					 <div class="bike-info">
-						 <div class="model">
-							 <h4>NISSAN GT-R 2018<span>$34 990.00</span></h4>							 
-						 </div>
-						 <div class="model-info">
-						     <select>
-							  <option value="volvo">ОПЦИИ</option>
-							  <option value="saab">573 Л.С.</option>
-							  <option value="opel">660 Л.С.</option>
-							  <option value="audi">800 Л.С.</option>
-							 </select>
-							 <a href="single1.html">КУПИТЬ</a>
-						 </div>						 
-						 <div class="clearfix"></div>
-					 </div>
-					 <div class="viw">
-						<a href="single1.html">Быстрый просмотр</a>
-					 </div>
-				 </li>
-				 <li>
-				 <img src="images/bik2.jpg" alt=""/>
-				 <div class="bike-info">
-						 <div class="model">
-							 <h4>SUBARU BRZ 2016<span>$21 990.00</span></h4>							 
-						 </div>
-						 <div class="model-info">
-						     <select>
-							  <option value="volvo">ОПЦИИ</option>
-							  <option value="saab">200 Л.С.</option>
-							  <option value="opel">260 Л.С.</option>
-							  <option value="audi">320 Л.С.</option>
-							 </select>
-							 <a href="single2.html">КУПИТЬ</a>
-						 </div>						 
-						 <div class="clearfix"></div>
-					 </div>
-					 <div class="viw">
-						<a href="single2.html">Быстрый Просмотр</a>
-					 </div>
-				 </li>
-				 <li>
-					 <img src="images/bik3.jpg" alt=""/>
-					 <div class="bike-info">
-						 <div class="model">
-							 <h4>SUBARU IMPREZA WRX STI 2018<span>$18 990.00</span></h4>							 
-						 </div>
-						 <div class="model-info">
-						     <select>
-							  <option value="volvo">ОПЦИИ</option>
-							  <option value="saab">280 Л.С.</option>
-							  <option value="opel">360 Л.С.</option>
-							 </select>
-							 <a href="single3.html">КУПИТЬ</a>
-						 </div>						 
-						 <div class="clearfix"></div>
-					 </div>
-					 <div class="viw">
-						<a href="single3.html">Быстрый Просмотр</a>
-					 </div>
-				 </li>
-				 <li>
-				     <img src="images/bik4.jpg" alt=""/>
-					 <div class="bike-info">
-						 <div class="model">
-							 <h4>TOYOTA SUPRA 1986<span>$12 490.00</span></h4>							 
-						 </div>
-						 <div class="model-info">
-						     <select>
-							  <option value="volvo">ОПЦИИ</option>
-							  <option value="saab">180 Л.С.</option>
-							  <option value="opel">220 Л.С.</option>
-							  <option value="audi">280 Л.С.</option>
-							 </select>
-							 <a href="single4.html">КУПИТЬ</a>
-						 </div>						 
-						 <div class="clearfix"></div>
-					 </div>
-					 <div class="viw">
-						<a href="single4.html">Быстрый Просмотр</a>
-					 </div>
-				 </li>
-				 <li>
-					 <img src="images/bik5.jpg" alt=""/>
-					 <div class="bike-info">
-						 <div class="model">
-							 <h4>TOYOTA MR2 1989<span>$8 990.00</span></h4>							 
-						 </div>
-						 <div class="model-info">
-						     <select>
-							  <option value="volvo">ОПЦИИ</option>
-							  <option value="saab">160 Л.С.</option>
-							  <option value="opel">210 Л.С.</option>
-							  <option value="audi">280 Л.С.</option>
-							 </select>
-							 <a href="single5.html">КУПИТЬ</a>
-						 </div>						 
-						 <div class="clearfix"></div>
-					 </div>
-					 <div class="viw">
-						<a href="single5.html">Быстрый Просмотр</a>
-					 </div>
-				 </li>
-				 <li>
-				      <img src="images/bik6.jpg" alt=""/>
-					  <div class="bike-info">
-						 <div class="model">
-							 <h4>MITSUBISHI LANCER EVOLUTION 9 2006<span>$15 490.00</span></h4>							 
-						 </div>
-						 <div class="model-info">
-						     <select>
-							  <option value="volvo">ОПЦИИ</option>
-							  <option value="saab">280 Л.С.</option>
-							 </select>
-							 <a href="single6.html">КУПИТЬ</a>
-						 </div>						 
-						 <div class="clearfix"></div>
-					 </div>
-					 <div class="viw">
-						<a href="single6.html">Быстрый Просмотр</a>
-					 </div>
-				 </li>
-		    </ul>
-			<script type="text/javascript">
-			 $(window).load(function() {			
-			  $("#flexiselDemo1").flexisel({
-				visibleItems: 3,
-				animationSpeed: 1000,
-				autoPlay: true,
-				autoPlaySpeed: 3000,    		
-				pauseOnHover:true,
-				enableResponsiveBreakpoints: true,
-				responsiveBreakpoints: { 
-					portrait: { 
-						changePoint:480,
-						visibleItems: 1
-					}, 
-					landscape: { 
-						changePoint:640,
-						visibleItems: 2
-					},
-					tablet: { 
-						changePoint:768,
-						visibleItems: 3
-					}
-				}
-			});
-			});
-			</script>
-			<script type="text/javascript" src="js/jquery.flexisel.js"></script>			 
-	</div>
-</div>
-<!---->
-<div class="contact">
-	<div class="container">
-		<h3>ЗАПОЛНИТЕ ЗАЯВКУ</h3>
-		<p></p>
-		<form>
-			 <input type="text" placeholder="ИМЯ" required="">
-			 <input type="text" placeholder="ФАМИЛИЯ" required="">
-			<input class="user" type="text" placeholder="ТЕЛЕФОН" required="">
-			<input class="user" type="text" placeholder="E-MAIL@MAIL.COM" required=""><br>
-			 <textarea placeholder="СООБЩЕНИЕ"></textarea>
-			 <input type="submit" value="ОТПРАВИТЬ">
-		</form>
-	</div>
-</div>
-<!---->
-<div class="footer">
-	 <div class="container wrap">
-		<div class="logo2">
-			 <a href="index.html"><img src="images/logo2.png" width="120" height="40" alt=""/></a>
-		</div>
-		<div class="ftr-menu">
-			 <ul>
-				 <li><a href="404.html">АВТОМОБИЛИ</a></li>
-				 <li><a href="404.html">ЗАПЧАСТИ</a></li>
-				 <li><a href="404.html">АКСЕССУАРЫ</a></li>
-				 <li><a href="contact.html">О НАС</a></li>
-			 </ul>
-		</div>
-		<div class="clearfix"></div>
-	 </div>
-</div>
-<!---->
-
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="m6 18 12-12M6 6h12v12"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M4 14v6h6M4 10V4h6m4 16h6v-6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="hamburger" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="alkhov-games/assets/alkhov.svg" alt="" width="44" height="38">Alkhov Games</a>
+      <nav id="nav" data-label="navigation" aria-label="На сайте">
+        <a href="#game" data-text="game">Игра</a>
+        <a href="#gallery" data-text="screens">Скриншоты</a>
+        <a href="#about" data-text="about">О студии</a>
+        <a href="#support" data-text="support">Поддержка</a>
+      </nav>
+      <div class="tools">
+        <div class="language">
+          <button type="button" class="lang" aria-expanded="false" aria-controls="languages" data-label="choose" aria-label="Выбрать язык">
+            <svg aria-hidden="true"><use href="#globe"/></svg><span>RU</span>
+            <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div id="languages" hidden>
+            <button type="button" lang="ru" data-language="ru">Русский</button>
+            <button type="button" lang="en" data-language="en">English</button>
+          </div>
+        </div>
+        <button type="button" class="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню" data-label="menu">
+          <svg aria-hidden="true"><use href="#hamburger"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="feature" id="game" aria-labelledby="title">
+      <div class="art"><img src="alkhov-games/assets/garage.webp" alt="" fetchpriority="high" width="2688" height="1520"></div>
+      <div class="wrap feature-body">
+        <div class="intro">
+          <h1 id="title">
+            <img src="alkhov-games/assets/pit-crew.svg" width="529" height="94" alt="PIT CREW">
+            <span lang="en">Auto Workshop</span>
+          </h1>
+          <p data-text="intro">Собери команду механиков, открой мастерскую у залива и верни к жизни три машины мечты.</p>
+          <div class="actions">
+            <a class="store" href="https://apps.apple.com/app/id6835821655"><img src="alkhov-games/assets/appstore-ru.svg" alt="Загрузить в App Store" width="165" height="55"></a>
+            <button type="button" class="watch">
+              <span class="play"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 3.8A1.4 1.4 0 0 1 7.1 2.6l10 6.2a1.4 1.4 0 0 1 0 2.4l-10 6.2A1.4 1.4 0 0 1 5 16.2Z"/></svg></span>
+              <span data-text="watch">Трейлер</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="row">
+        <h2 id="gallery-title" data-text="shots">Кадры из игры</h2>
+        <div class="buttons">
+          <button type="button" class="circle previous" data-step="-1" aria-controls="strip" aria-label="Назад" data-label="prev"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+          <button type="button" class="circle" data-step="1" aria-controls="strip" aria-label="Вперёд" data-label="next"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+        </div>
+      </div>
+      <div id="strip"></div>
+    </section>
+    <div class="wrap information">
+      <section id="about">
+        <img src="alkhov-games/assets/coupe.webp" alt="" width="116" height="116" loading="lazy">
+        <div>
+          <h2 data-text="about">О студии</h2>
+          <p data-text="bio">Alkhov Games — независимая студия мобильных игр. В PIT CREW можно заглянуть на одну смену или провести целый вечер за восстановлением любимого купе.</p>
+        </div>
+      </section>
+      <section id="support">
+        <h2 data-text="support">Поддержка</h2>
+        <p data-text="help">Вопрос по игре или покупке? Напиши нам.</p>
+        <a class="mail" href="mailto:aktivia32@gmail.com?subject=PIT%20CREW">aktivia32@gmail.com<svg aria-hidden="true"><use href="#up"/></svg></a>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Alkhov Games</span>
+    <a href="pit-crew-support/index.html#support" data-text="helpLink">Помощь по игре</a>
+    <a href="pit-crew-support/index.html#privacy" id="policy" data-text="privacy">Конфиденциальность</a>
+    <a href="pit-crew-support/index.html#license" data-text="license">Лицензия</a>
+  </footer>
+  <dialog id="viewer" aria-labelledby="caption">
+    <div class="viewer-body">
+      <div class="row">
+        <p id="caption" aria-live="polite"></p>
+        <button type="button" class="circle close" data-label="close" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+      </div>
+      <video hidden controls playsinline preload="none" lang="ru" aria-label="PIT CREW"></video>
+      <div class="photograph" hidden>
+        <img id="photo" alt="">
+        <div class="row">
+          <button type="button" class="circle previous" data-slide="-1" data-label="prev" aria-label="Назад"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+          <span id="counter"></span>
+          <button type="button" class="circle" data-slide="1" data-label="next" aria-label="Вперёд"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
-
